@@ -1,0 +1,70 @@
+{
+  "agent_name": "CodeSentry",
+  "agent_id": "6999d3cb55533a893b08fabd",
+  "description": "AI-powered code review agent that analyzes code changes from GitHub pull requests for quality issues, bugs, security vulnerabilities, style violations, and best practice adherence",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "health_score": "number",
+      "total_issues": "number",
+      "critical_count": "number",
+      "warning_count": "number",
+      "info_count": "number",
+      "top_priorities": [
+        "string"
+      ],
+      "positive_observations": [
+        "string"
+      ]
+    },
+    "issues": [
+      {
+        "severity": "string",
+        "category": "string",
+        "title": "string",
+        "description": "string",
+        "line_reference": "string",
+        "suggestion": "string",
+        "code_example": "string"
+      }
+    ],
+    "review_metadata": {
+      "files_analyzed": "number",
+      "language_detected": "string",
+      "review_focus": "string"
+    }
+  },
+  "example_response": {
+    "summary": {
+      "health_score": 0,
+      "total_issues": 0,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "top_priorities": [
+        "sample string"
+      ],
+      "positive_observations": [
+        "sample string"
+      ]
+    },
+    "issues": [
+      {
+        "severity": "sample string",
+        "category": "sample string",
+        "title": "sample string",
+        "description": "sample string",
+        "line_reference": "sample string",
+        "suggestion": "sample string",
+        "code_example": "sample string"
+      }
+    ],
+    "review_metadata": {
+      "files_analyzed": 0,
+      "language_detected": "sample string",
+      "review_focus": "sample string"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "CodeReviewResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "summary": {
+          "type": "object",
+          "properties": {
+            "health_score": { "type": "number" },
+            "total_issues": { "type": "number" },
+            "critical_count": { "type": "number" },
+            "warning_count": { "type": "number" },
+            "info_count": { "type": "number" },
+            "top_priorities": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "positive_observations": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          },
+          "required": ["health_score", "total_issues", "critical_count", "warning_count", "info_count", "top_priorities", "positive_observations"],
+          "additionalProperties": false
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "severity": { "type": "string" },
+              "category": { "type": "string" },
+              "title": { "type": "string" },
+              "description": { "type": "string" },
+              "line_reference": { "type": "string" },
+              "suggestion": { "type": "string" },
+              "code_example": { "type": "string" }
+            },
+            "required": ["severity", "category", "title", "description", "line_reference", "suggestion", "code_example"],
+            "additionalProperties": false
+          }
+        },
+        "review_metadata": {
+          "type": "object",
+          "properties": {
+            "files_analyzed": { "type": "number" },
+            "language_detected": { "type": "string" },
+            "review_focus": { "type": "string" }
+          },
+          "required": ["files_analyzed", "language_detected", "review_focus"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["summary", "issues", "review_metadata"],
+      "additionalProperties": false
+    }
+  }
+}

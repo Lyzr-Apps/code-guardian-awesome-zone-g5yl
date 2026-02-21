@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Code / PR Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "codesentry_agent",
+      "type": "Agent",
+      "label": "CodeSentry Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Review Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "codesentry_agent"
+    },
+    {
+      "source": "codesentry_agent",
+      "target": "output_node"
+    }
+  ]
+}

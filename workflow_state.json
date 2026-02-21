@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "codesentry": {
+      "agent_id": "6999d3cb55533a893b08fabd",
+      "name": "CodeSentry",
+      "type": "json"
+    }
+  }
+}
